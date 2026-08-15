@@ -9,7 +9,7 @@
 - 🛡️ Passionate about **Networking , Cybersecurity** and CTF challenges.
 - 💻 Experienced in building Full-Stack apps with **React**, **PHP**, and **Java Spring Boot**.
 - 🎮 Creator of projects like *Neon Bounce* and *Broken Lock CTF*.
-- 🎨 Huge fan of Dark-themed and Matrix-style UIs.
+
 
 ### 🛠️ Tech Stack & Tools
 <div align="left">
