@@ -5,7 +5,7 @@
 </div>
 
 ### 👨‍💻 About Me
-- 🎓 BSc (Hons) in Information Communication Technology at **University of Vavuniya**
+- 🎓 Bict (Hons) in Information Communication Technology at **University of Vavuniya**
 - 🛡️ Passionate about **Networking , Cybersecurity** and CTF challenges.
 - 💻 Experienced in building Full-Stack apps with **React**, **PHP**, and **Java Spring Boot**.
 - 🎮 Creator of projects like *Neon Bounce* and *Broken Lock CTF*.
