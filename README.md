@@ -17,11 +17,10 @@
 <a href="https://github.com/PamathMandinu">
   <img src="https://img.shields.io/badge/GitHub-PamathMandinu-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN](www.linkedin.com/in/pamath-mandinu">
-  
+<a href="https://www.linkedin.com/in/pamath-mandinu">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:YOUR-EMAIL@example.com">
+<a href="mailto:pamath2005@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-6d28d9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
@@ -132,10 +131,6 @@ status:    Always building
 <br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=PamathMandinu&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
-
-<br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=PamathMandinu&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=bc8cff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
