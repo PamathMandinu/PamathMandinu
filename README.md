@@ -17,7 +17,8 @@
 <a href="https://github.com/PamathMandinu">
   <img src="https://img.shields.io/badge/GitHub-PamathMandinu-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/pamath-mandinu-819b2a25b">
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN](www.linkedin.com/in/pamath-mandinu">
+  
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:YOUR-EMAIL@example.com">
