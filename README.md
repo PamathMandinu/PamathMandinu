@@ -125,8 +125,8 @@ status:    Always building
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=PamathMandinu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9&rank_icon=github&count_private=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PamathMandinu&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Most used languages" />
+<img width="48%" src="https://raw.githubusercontent.com/PamathMandinu/PamathMandinu/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics" />
+<img width="48%" src="https://raw.githubusercontent.com/PamathMandinu/PamathMandinu/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" />
 
 <br/>
 
